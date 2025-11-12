@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm Alp Deniz Öktem. I am a student of Computer Programming at  Kavram Meslek Üniversitesi.<br>🌱 I’m currently learning C# - JavaScript - HTML<br>💬 If you have questions for me you can ask via my social media platforms<br>
+🔭 I'm Alp Deniz Öktem. I am a student of Computer Programming at  Kavram Meslek Üniversitesi.<br>🌱 I’m currently learning C# - JavaScript - HTML5 - CSS<br>💬 If you have questions for me you can ask via my social media platforms<br>
 
 
 ## 🌐 Socials:
